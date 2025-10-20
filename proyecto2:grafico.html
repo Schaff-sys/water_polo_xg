@@ -1,0 +1,5 @@
+# Código Python para generar el HTML
+import plotly.express as px
+
+fig = px.scatter(x=[1,2,3,4], y=[10,11,12,13], title="Gráfico de ejemplo")
+fig.write_html("projects/proyecto2/grafico.html")
